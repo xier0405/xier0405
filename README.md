@@ -26,6 +26,17 @@
 
 Android · Linux · Wear OS · Self-hosted
 
+### 📦 [LPM — Linux Package Manager](https://github.com/xier0405/LPM)
+
+一個為 Linux 使用者打造的 TUI 套件管理工具！
+
+希望讓套件管理變得更加直覺、簡單且有趣，
+同時保留終端機獨有的魅力。
+
+> CLI 是一門藝術，而 TUI 讓它更加完整。
+
+Python · Textual · Rich · Linux
+
 ### My little homelab
 
 家裡養了一隻 Proxmox VE。
