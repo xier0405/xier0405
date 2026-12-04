@@ -1,101 +1,60 @@
-# Hi, I'm Xier! (˶˃ ᵕ ˂˶)
+# はじめまして！I'm Xier ♡
 
-一個普通的大學生，也是喜歡折騰各種技術的女孩子。
+一隻生活在臺灣、喜歡 Linux 的女孩子 ฅ՞•ﻌ•՞ฅ
 
-Linux Enthusiast · Open Source · Self-hosting · Developer
+平常喜歡寫寫 Code、折騰伺服器，
+還有製造一些奇奇怪怪的小東西！
 
-## About Me
+> Just for fun, just for freedom.
 
-- 喜歡 Linux 與自由開源軟體。
-- 喜歡自己架設服務，而不是依賴大型科技公司的生態系。
-- Lenovo ThinkPad T490 使用者。
-- 正在探索跨平台應用程式、物聯網與網路技術。
-- 比起追求成為多厲害的工程師，更喜歡單純享受技術本身。
+## ♡ About me
 
-## My Philosophy
+- 可愛的女孩子！
+- Linux 原住民（？）
+- ThinkPad T490 飼主
+- 喜歡開源軟體與自架服務
+- 對奇怪的技術有無限的好奇心
+- 喜歡 Kipfel！
 
-我希望科技能夠更加自由、透明且容易被理解。
-
-- Open Source — 知識與技術應當能被共享。
-- Local-first — 不依賴網路也能正常使用軟體。
-- Self-hosted — 自己的資料，由自己掌握。
-- Privacy — 尊重每一位使用者的隱私。
-- Interoperability — 不讓裝置受限於單一品牌的生態系。
-
-## Current Projects
+## ♡ My little projects
 
 ### PowerMesh
 
-一個正在開發中的跨平台電量監測專案。
+正在慢慢長大的跨平台電量監測專案。
 
-希望能夠打破不同作業系統與硬體品牌之間的限制，
-讓使用者自由地查看及管理自己的裝置電量資訊。
+希望有一天，各種裝置都能不受品牌與作業系統的限制，自由地交換資訊。
 
-目前開發方向：
+Android · Linux · Wear OS · Self-hosted
 
-- Android
-- Linux
-- Wear OS
-- Self-hosted Server
-- Bluetooth / IoT Integration
+### My little homelab
 
-## Technologies
+家裡養了一隻 Proxmox VE。
 
-### Programming
+裡面住著好多 Debian、Docker Containers 和一些奇奇怪怪的服務。
 
-- Kotlin
-- Python
-- C / C++
-- Shell Script
+偶爾會壞掉，但修好它也是樂趣的一部分！
 
-### Application Development
+## ♡ Things I play with
 
-- Android SDK
-- Jetpack Compose
-- Wear OS
-- REST API
-- SQLite
+![Tech Stack](https://skillicons.dev/icons?i=linux,debian,kotlin,py,cpp,bash,docker,git,androidstudio,sqlite&perline=5)
 
-### Infrastructure
+還有 ESP32、LoRa、Meshtastic，以及各種有趣的小東西。
 
-- Linux
-- Debian / Ubuntu
-- Proxmox VE
-- Docker
-- Ansible
-- WireGuard
-- Git
+## ♡ My wishes
 
-### Hardware & Communication
+希望科技可以更加自由，
+希望知識不會被封閉的生態系所限制，
+希望每個人都能享受探索與創造的樂趣。
 
-- ESP32
-- ESPHome
-- Bluetooth / BLE
-- LoRa
-- Meshtastic
+也希望這個世界能對大家溫柔一點。
 
-## My Homelab
+## ♡ Find me
 
-使用 Proxmox VE 建立自己的小型基礎設施。
-
-在家裡運行各種自架服務、虛擬機與容器，
-探索網路、系統管理、自動化及分散式應用。
-
-## Currently Exploring
-
-- 跨平台應用程式開發
-- 離線優先的軟體架構
-- 自架服務與去中心化技術
-- 裝置遙測與資料同步
-- 開放且不受品牌限制的裝置生態系
-
-## Contact
-
-- Instagram: xier_17y
-- Discord: xier7664
+- Discord: `xier7664`
+- Instagram: [@xier_17y](https://www.instagram.com/xier_17y/)
 
 ---
 
-Technology should empower people, not restrict them.
+*Powered by curiosity, Linux and love ♡*
 
-希望科技更加自由，也希望世界能夠更加溫柔。
+今日もゆっくり、少しずつ。
