@@ -62,7 +62,7 @@ Python · Textual · Rich · Linux
 ## ♡ Find me
 
 - Discord: `xier7664`
-- Instagram: [@xier_17y](https://www.instagram.com/xier_18y/)
+- Instagram: [@xier_18y](https://www.instagram.com/xier_18y/)
 - 
 
 ---
