@@ -18,7 +18,7 @@
 
 ## ♡ My little projects
 
-### PowerMesh
+### [PowerMesh](https://github.com/PowerMesh-Project)
 
 正在慢慢長大的跨平台電量監測專案。
 
@@ -26,7 +26,7 @@
 
 Android · Linux · Wear OS · Self-hosted
 
-### 📦 [LPM — Linux Package Manager](https://github.com/xier0405/LPM)
+### [LPM — Linux Package Manager](https://github.com/xier0405/LPM)
 
 一個為 Linux 使用者打造的 TUI 套件管理工具！
 
